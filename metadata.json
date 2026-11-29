@@ -1,0 +1,6 @@
+{
+  "name": "DETONATE // DESK",
+  "description": "Apple-inspired interactive stress-relief web application powered by Gemini Vision spatial detection and a multi-layer HTML5 Canvas destruction engine.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
